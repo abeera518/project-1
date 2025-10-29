@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="Button" onclick="greetings()">greet me</button>
+    <p id="time"></p>
+    <p id="greet"></p>
+    <p id="while"></p>
+    <script>
+        var x=10;
+        var y=5;
+        var a=65;
+        var d=null;
+        var e;
+        document.write("y and x are equal: " + (y==x) + "<br>");
+        document.write("y and x are not equal: " + (y!=x) + "<br>");
+        document.write("the value of d is"+ d + "<br>");
+        document.write("the value of e is"+ e + "<br>");
+        function greetings() {
+            var today = new Date();
+            var hourNow = today.getHours();
+            var greeting;
+            if (hourNow > 18) {
+                greeting = 'Good evening!';
+            } else if (hourNow > 12) {
+                greeting = 'Good afternoon!';
+            } else if (hourNow > 0) {
+                greeting = 'Good morning!';
+            } else {
+                greeting = 'Welcome!';
+            }
+            document.getElementById('time').innerHTML = "Current hour: " + hourNow;
+            document.getElementById('greet').innerHTML = greeting;
+
+           var text = "";
+              var i = 0;
+                while (i < 10) {
+                    text += "The number is " + i + "<br>";
+                    i++;
+                }
+            document.getElementById("while").innerHTML = text;
+        }
+    </script>
+</body>
+</html>
